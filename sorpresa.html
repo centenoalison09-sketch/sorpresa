@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mi Flipbook con Música</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+    .fp-iframe {
+      border: none;
+      width: 100%;
+      height: 100%;
+    }
+    .musica-control {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9999;
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 10px;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Flipbook en pantalla completa -->
+  <iframe allowfullscreen="allowfullscreen" allow="clipboard-write" 
+          scrolling="no" class="fp-iframe" 
+          src="https://heyzine.com/flip-book/25931a7b07.html">
+  </iframe>
+
+  <!-- Música automática (puede que el navegador la bloquee hasta que el usuario interactúe) -->
+  <audio id="musica" autoplay loop hidden>
+    <source src="micancion.mp3" type="audio/mp3">
+    Tu navegador no soporta audio en HTML5.
+  </audio>
+
+  <!-- Controles de música -->
+  <div class="musica-control">
+    <audio controls loop>
+      <source src="ddd.mp4" type="audio/mp3">
+    </audio>
+  </div>
+</body>
+</html>
+
